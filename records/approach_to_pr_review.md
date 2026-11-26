@@ -45,6 +45,12 @@ You will also have to choose a reviewer. We have two groups set up in GitHub who
 
 As a rule of thumb, if the `pipeliners` group is available as a reviewer option in a repository, use that. If not, use `devs`.
 
+One drawback of using GitHub groups to tag groups of reviewers is that it is not explicit who _precisely_ is responsible for reviewing the PR. To ensure that your PR is reviewed in a timely fashion, it is a good idea to follow up with that group (on Teams or in a standup) and get someone to agree to review your PR. This is one of many good reasons to keep your PRs short and well-scoped - you'll be much more likely to get review volunteers and a quick review if the review does not require much cognitive overhead on the part of the reviewer.
+
+### Review timeframes
+
+If your PR has been open for several days with no response from the reviewer, follow up with them. We don't like PRs that are open for a long time without review; the point of making PRs is to land code and that process should not be unreasonably bottlenecked by the review step, but at the same time you as the PR author are the one with the vested interest in landing the code and so you'll have to push if review isn't getting any traction. You might need to change reviewer if the original reviewer no longer has time. The dev team will be monitoring stale PRs and following up on (and potentially closing) any that have been open for more than two weeks without progress.
+
 ## Reviewing a PR
 
 The first thing to remember when reviewing a PR is: you do not need to go into it as an expert. You do not even need all of the context around the changes. You are reviewing something a human has submitted and taken responsibility for, and you should be able to have a conversation with that human.
@@ -68,6 +74,8 @@ Mousing over any line in either of the previous/changed states will cause a blue
 Go through the changes proposed in the PR and leave comments on things that look like a problem (e.g. unclear function/variable naming, commented out code, hardcoded secrets/credentials), or which you don't understand.
 
 When you are done, click the green "Submit Review" button in the top right-hand corner of the diff interface. This will allow you to make a final comment summarising your overall thoughts about the PR, along with the review outcome. The final comment does not need to be tremendously detailed, and if the code looked sane and you didn't leave any comments it's fine for it to be a simple one-word "Thanks!".
+
+**Important note**: PR reviews are _not_ the same thing as the "Comment" button underneath the PR description! That's just for leaving individual comments discussing the PR in general, so don't use it unless that's your intention.
 
 ## Review outcome
 
